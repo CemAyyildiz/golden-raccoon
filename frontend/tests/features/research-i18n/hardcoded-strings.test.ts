@@ -11,6 +11,7 @@ const NON_LINGUISTIC: ReadonlyArray<{ text: string | RegExp; reason: string }> =
   { text: "en-US", reason: "BCP 47 tag passed to Intl number formatting of data values" },
   { text: /^var\(--[a-z-]+\)$/, reason: "CSS custom property reference" },
   { text: /^(application|text)\/[a-z+.-]+$/, reason: "MIME type" },
+  { text: /^(Public Global Stellar|Test SDF) Network ; September 2015$/, reason: "Stellar network passphrase, a protocol constant" },
 ];
 
 const allow = (text: string) =>
