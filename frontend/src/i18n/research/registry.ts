@@ -1,5 +1,6 @@
 import type { ResearchNamespace } from "./core";
 import { researchKitMessages } from "./catalogues/kit";
+import { liquidityDepthMessages } from "./catalogues/liquidity-depth";
 
 /**
  * Every research namespace that has been extracted into a catalogue.
@@ -14,4 +15,5 @@ import { researchKitMessages } from "./catalogues/kit";
  */
 export const researchNamespaces: ReadonlyArray<{ slug: string; kind: "shared" | "workbench"; namespace: ResearchNamespace }> = [
   { slug: "_kit", kind: "shared", namespace: researchKitMessages },
+  { slug: "liquidity-depth", kind: "workbench", namespace: liquidityDepthMessages },
 ];
